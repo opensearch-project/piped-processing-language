@@ -11,4 +11,9 @@ This document contains a list of maintainers in this repo. See [opensearch-proje
 | Chloe                 | [chloe-zh](https://github.com/chloe-zh) | Amazon      |
 | Chen Dai              | [dai-chen](https://github.com/dai-chen) | Amazon      |
 | Nick Knize            | [nknize](https://github.com/nknize)     | Amazon      |
+
+## Emeritus
+
+| Maintainer            | GitHub ID                               | Affiliation |
+| --------------------- | --------------------------------------- | ----------- |
 | Charlotte Henkle      | [CEHENKLE](https://github.com/CEHENKLE) | Amazon      |
